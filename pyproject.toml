@@ -5,7 +5,9 @@ description = "Application SGDT pour la gestion de la dette technique."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "pandas>=2.0",
     "SQLAlchemy>=2.0",
+    "streamlit>=1.35",
 ]
 
 [project.optional-dependencies]
